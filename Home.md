@@ -1,0 +1,1 @@
+Welcome to the MyBB Omnicoin plugin wiki. This is the official documentation of the plugin.
