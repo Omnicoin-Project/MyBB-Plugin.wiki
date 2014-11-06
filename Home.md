@@ -17,9 +17,6 @@ Screenshots
 Installation:<br />
 <img src="http://i.imgur.com/5bmUZox.png" />
 
-User profile without address:
-<img src="http://i.imgur.com/Vam3nrS.png" />
-
 User CP "Edit Profile" page:
 <img src="http://i.imgur.com/KG6CIye.png" />
 
@@ -29,7 +26,9 @@ Example error message, using javascript alert(""):
 <img src="http://i.imgur.com/WwapRLJ.png" />
 
 Profile with address added:
-<img src="http://i.imgur.com/2nNNFXM.png" />
+<img src="http://i.imgur.com/bvhGQuq.png" />
+
+If a profile does not have an address added, then the profile will not display the omnicoin address section or balance at all. The address is also shown on the Usercp homepage of the user.
 
 Address history page:
 <img src="http://i.imgur.com/iUsdqUb.png" />
@@ -40,5 +39,10 @@ When any address is clicked on, it will open https://omnicha.in/?address=ADDRESS
 
 Address history page when no addresses are provided:
 <img src="http://i.imgur.com/N2EzOCx.png" />
+
+Post with address balance showing, and post when no address is added:
+<img src="http://i.imgur.com/bfZpfXW.png" />
+
+The balances are updated no more than once per hour, to ensure the load is not too great.
 
 **All inputs are properly sanitized against attacks such as SQL injection.**
