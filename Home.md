@@ -38,4 +38,7 @@ The address history page checks to ensure that a user is logged in before viewin
 
 When any address is clicked on, it will open https://omnicha.in/?address=ADDRESS to display information, balance and transactions for that address.
 
-All inputs are properly sanitized against attacks such as SQL injection. 
+Address history page when no addresses are provided:
+<img src="http://i.imgur.com/N2EzOCx.png" />
+
+**All inputs are properly sanitized against attacks such as SQL injection.**
