@@ -43,6 +43,11 @@ Address history page when no addresses are provided:
 Post with address balance showing, and post when no address is added:
 <img src="http://i.imgur.com/bfZpfXW.png" />
 
+Omnicoin address search page:
+<img src="http://i.imgur.com/vSBztF9.png" />
+
+Omnicoin search results page:
+<img src="http://i.imgur.com/JqEuWb3.png" />
 The balances are updated no more than once per hour, to ensure the load is not too great.
 
 **All inputs are properly sanitized against attacks such as SQL injection.**
